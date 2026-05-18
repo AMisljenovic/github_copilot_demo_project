@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Budget Board</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">Copilot demo</p>
+      <h1>Task Budget Board</h1>
+      <p>Small vanilla JavaScript app with one intentional bug and one feature request.</p>
+    </header>
+
+    <section class="toolbar" aria-label="Task controls">
+      <input id="taskSearch" type="search" placeholder="Search tasks..." aria-label="Search tasks" />
+      <button id="resetButton" type="button">Reset demo data</button>
+    </section>
+
+    <section class="summary" aria-live="polite">
+      <article><strong id="openCount">0</strong><span>Open tasks</span></article>
+      <article><strong id="doneCount">0</strong><span>Done tasks</span></article>
+      <article><strong id="totalBudget">€0</strong><span>Visible budget</span></article>
+    </section>
+
+    <section>
+      <h2>Tasks</h2>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
